@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script defer src="script.js"></script>
+        <style>
+
+        .booking_system_title {
+            font-size: 28px;
+            text-align: center;
+        }
+        .booking_system_container {
+            border: 3px solid salmon;
+            padding: 15px;
+            width: 300px;
+            margin: 0 auto;
+        }
+
+        label {
+            display: block;
+            padding: 5px 0;
+            margin-bottom: 10px;
+            text-align: left;
+        }
+
+        .booking_form_input {
+            display: block;
+            margin-top: 5px;
+            width: 100%;
+        }
+
+        </style>
+
+    </head>
+    <body>
+        <div class="booking_system_container" id="booking_system_container"> 
+            <h1 class="booking_system_title" id="booking_system_title">Simple Booking System</h1>
+            <label for="customer_fname">First Name:<input type ="text" minlength="1" id="customer_fname" class="booking_form_input"></label>
+            <label for="customer_sname">Last Name:<input type="text" minlength="1" id="customer_sname" class="booking_form_input"></label>
+            <label for="customer_email">Email Address:<input type="email" id="customer_email" class="booking_form_input"></label>
+            <label for="customer_phone">Phone Number:<input type="tel" id="customer_phone" class="booking_form_input"></label>
+            <label for="select_class">Class:<select id="select_class" class="booking_form_input">
+                <option value = "Boxing">Boxing</option>
+                <option value= "Kick-boxing">Kick-boxing</option>
+                <option value="Muay Thai">Muay Thai</option>
+                <option value="Brazillian Ju-Jitsu">Brazillian Ju-Jitsu</option>
+                <option value="Judo">Judo</option>
+            </select></label>
+
+            <label for="select_date">Booking Date:<input type="date" id="select_date" class="booking_form_input"></label>
+            <label for="select_time">Booking Time:<input type="time" id="select_time" class="booking_form_input"></label>
+            <input type="submit" value="Book Now" id="submit_booking" class="booking_form_input"><label>
+
+            <span id="error_message" class="error_message"></span>
+         </div>
+
+
+    </body>
+</html>
